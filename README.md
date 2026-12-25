@@ -7,7 +7,7 @@ EmoLex is a playful bilingual (English + Chinese) feelings dictionary for childr
 - **225 browsable concepts:** five original pilot concepts plus **220 expanded legacy concepts**, each with an English/Chinese headword, definition, one everyday scene and **three individually drafted bilingual expressions** under **YOU CAN SAY...**
 - **10 additional ambiguity-sensitive concepts** are preserved in the editorial sources but **withheld** from public browsing until reviewed (including adult/clinical senses or terms that are not clearly feelings). None is silently discarded.
 - Independent **Explore → Detail** pages on phones; simultaneous master–detail panels on wider iPads and desktops. Search, filter, browser history, deep links such as `?word=joy`, language order toggle, headword and sentence TTS, related feelings, Share link and offline Share image are included.
-- Every concept currently uses the same intentional, neutral `feeling-placeholder.svg`. Actual illustrations will be produced in a **separate later PR** following [DESIGN-PATTERN.md](docs/DESIGN-PATTERN.md) and [ILLUSTRATION-BIBLE.md](docs/ILLUSTRATION-BIBLE.md).
+- The 225 pilot entries preview local WebP illustrations in Explore, detail, PNG and Markdown. Select a draft with `preview: true` in `art/manifest.json` and run `npm run build:data`. A new staged version clears that selection. Canonical publication still requires separate approval.
 
 **Content status:** this is a **broad editorial preview**, not a human-approved bilingual dictionary. The original legacy explanatory texts have been preserved and the new scenes/expressions drafted individually, but final meaning, translation and child-suitability approval is still outstanding. In particular, do **not** confuse successful automated validation with editorial sign-off.
 
@@ -67,7 +67,7 @@ The root `plugin.json` is the plug-in manifest; `static/emotions/` is the entire
 
 1. **PR #1:** preserve the complete legacy bilingual source, make editorial drafts browseable, fix ambiguous senses, define the unified playful editorial UI and all static plug-in machinery. Merge for **personal editorial preview** after your own device smoke test; do not label it fully reviewed.
 2. **Editorial follow-up:** resolve the seven source gaps, 80 Chinese source occurrences, 10 withheld terms, and all outstanding review flags; approve translation, meaning, expressions and child suitability per concept. Only then mark content `published` and expect `release:check` to pass.
-3. **Separate illustration branch:** produce Playful Color Sketch artwork using the already agreed illustration bible, then replace the shared placeholder via each concept's `illustration.src/stage/alt`. No redefinition of design direction is needed.
+3. **Illustration release:** review bilingual alt text and assign approved artwork in canonical sources before publication.
 
 See [CONTENT-AUDIT.md](docs/CONTENT-AUDIT.md), [CONTENT-EDITORIAL.md](docs/CONTENT-EDITORIAL.md), [REVIEW-LEDGER.md](docs/REVIEW-LEDGER.md) and [MOBILE-EXPERIENCE.md](docs/MOBILE-EXPERIENCE.md) for editorial and QA details.
 
@@ -88,7 +88,7 @@ Run `npm run review:editorial` to inspect an advisory full-catalog lint summary;
 
 ## Full corpus editorial calibration (PR #2)
 
-All **230 migrated canonical concepts** now have proposed, individually revised EN/ZH definitions and matching still-scene scenarios, plus **70 extra bilingual expression corrections across 67 concepts**. The original 235 ZIP occurrences and five pilot links remain intact. There are **230 source-linked editorial review packets** and **230 conceptual future-illustration candidates**; these are reviewer aids, not approved storyboards or artwork. The 10 initially withheld high-risk senses remain withheld, 220 legacy previews plus the five original pilots remain visible, and all images continue to use the neutral placeholder.
+All **230 migrated canonical concepts** now have proposed, individually revised EN/ZH definitions and matching still-scene scenarios, plus **70 extra bilingual expression corrections across 67 concepts**. The original 235 ZIP occurrences and five pilot links remain intact. There are **230 source-linked editorial review packets** and **230 conceptual future-illustration candidates**; these are reviewer aids, not approved storyboards or artwork. The 10 initially withheld high-risk senses remain withheld, 220 legacy previews plus the five original pilots remain visible, and the neutral placeholder remains available as a fallback.
 
 See [Full Corpus Calibration](docs/FULL-CORPUS-CALIBRATION.md), [EmoLex Plain Language](docs/PLAIN-LANGUAGE.md), and [Static Visual Explanation](docs/VISUAL-EXPLANATION.md). To regenerate editorial/runtime outputs from the canonical overlay, run `npm run migrate:legacy`; `npm run review:packets` rebuilds the deterministic before/after and art-planning packets. `npm test` checks reproducibility. Automatic checks and LLM-assisted proposals do not qualify as independent editorial approval; the full publication coverage gate remains separate.
 

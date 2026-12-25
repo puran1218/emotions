@@ -9,7 +9,7 @@ The original share PNG deliberately included only the first **two** YOU CAN SAY 
 | Format | Content | Use |
 | --- | --- | --- |
 | **Share/Save image (PNG)** | Current EN/ZH headword, scene illustration, complete bilingual definition, scenario, **every (3–4) spoken example**, A LITTLE CLOSER (when enabled), and actual Related Feelings labels | Share a readable, still, long picture. Text is in the image (not selectable), audio is not embedded. |
-| **Download full entry (.md)** | Every bilingual definition/scenario/example, A LITTLE CLOSER with a distinct takeaway and both comparison meanings, Related Feelings, and link to the actual current illustration | Copy, edit, archive, or review a single word in Markdown. The linked image needs the site to remain accessible. |
+| **Download full entry (.md)** | Every bilingual definition/scenario/example, A LITTLE CLOSER with a distinct takeaway and both comparison meanings, Related Feelings, and link to the actual current illustration | Copy, edit, archive, or review a single word in Markdown. Downloads embed the WebP for offline readers that support data URLs and retain a source link. If embedding fails, the link needs the site to remain accessible. |
 | **Share link** | Opens the live interactive word page, including browser TTS | Share the most interactive version; requires an accessible published URL. |
 
 **Caveat:** the current source data and the new 225 contrasts are an editorial preview; download integrity is not an editorial certificate. Export does not produce a 225-page PDF, bundle offline illustration images, or package voice recordings. True native Safari image sharing still needs a device check.

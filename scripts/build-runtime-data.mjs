@@ -4,7 +4,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const assets=JSON.parse(fs.readFileSync(path.join(root,'art/manifest.json'),'utf8')).assets;
+const previews=new Map(assets.filter(a=>a.preview===true && a.stage==='draft' && a.file)
+  .map(a=>[a.concept_id,a.file.replace(/^static\/emotions\//,'./')]));
 export const projectConcept=function project(item){
+  const preview=item.status==='pilot' && item.illustration.stage==='pending' && previews.get(item.id);
   return {
     id:item.id,
     needs:item.taxonomy.needs,
@@ -16,9 +20,9 @@ export const projectConcept=function project(item){
     say:item.expression.map(({en,zh})=>({en,zh})),
     related:item.related_ids,
     visual:item.illustration.asset_id.replace(/-storyboard$/,""),
-    alt:item.illustration.alt,
+    alt:preview ? item.scenario : item.illustration.alt,
     status:item.status,
-    illustration:{src:item.illustration.src,stage:item.illustration.stage}
+    illustration:preview ? {src:preview,stage:"preview"} : {src:item.illustration.src,stage:item.illustration.stage}
   };
 };
 

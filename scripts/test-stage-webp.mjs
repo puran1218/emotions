@@ -28,11 +28,14 @@ try{
     b.writeUInt16LE(960,26);b.writeUInt16LE(640,28);
     return b;
   }
-  for(const id of ['joy','frustration'])fs.writeFileSync(path.join(temp,'images',id+'-v01.webp'),mockWebP());
-  const map={version:1,entries:[
-    {id:'joy',file:'images/joy-v01.webp',version:'01'},
-    {id:'frustration',file:'images/frustration-v01.webp',version:'01'}
-  ]};
+  const map={version:1,entries:['joy','frustration'].map(id=>{
+    const version=Array.from({length:99},(_,i)=>String(i+1).padStart(2,'0'))
+      .find(v=>!fs.existsSync('static/emotions/images/'+id+'-v'+v+'.webp'));
+    assert.ok(version,'No free revision for '+id);
+    const file='images/'+id+'-v'+version+'.webp';
+    fs.writeFileSync(path.join(temp,file),mockWebP());
+    return {id,file,version};
+  })};
   fs.writeFileSync(path.join(temp,'batch.json'),JSON.stringify(map));
   const o=argsOf(['--batch',temp,'--map',path.join(temp,'batch.json'),'--dry-run']);
   const before=fs.readFileSync('art/manifest.json','utf8');

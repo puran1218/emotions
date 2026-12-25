@@ -121,6 +121,7 @@ function stagedManifest(plan){
   for(const c of plan.candidates){
     let entry=result.assets.find(x=>x.concept_id===c.id);
     if(!entry){entry={concept_id:c.id};result.assets.push(entry);}
+    delete entry.preview; // A new revision needs its own preview selection.
     entry.file=c.file;
     entry.format='webp';
     entry.stage='draft';

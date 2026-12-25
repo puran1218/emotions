@@ -53,6 +53,26 @@
       'Content, translations and contrasts are editorial previews, not independently approved.','');
     return lines.join('\n');
   }
+  async function offlineMarkdown(entry,lang,insight,entries,baseUrl){
+    const text=markdown(entry,lang,insight,entries,baseUrl);
+    const src=entry.illustration?.src;
+    if(!/^\.\/images\/[a-z0-9-]+\.webp$/.test(src||''))return text;
+    const url=new URL(src,baseUrl).href;
+    try{
+      const response=await fetch(url,{mode:'same-origin'});
+      if(!response.ok)return text;
+      const blob=await response.blob();
+      const data=await new Promise((resolve,reject)=>{
+        const reader=new FileReader();
+        reader.onload=()=>resolve(reader.result);
+        reader.onerror=()=>reject(reader.error);
+        reader.readAsDataURL(blob.slice(0,blob.size,'image/webp'));
+      });
+      return text.replace(']('+url+')',()=>']('+data+')\n\n[Original image · 原图]('+url+')');
+    }catch{
+      return text; // Preserve the linked illustration if offline embedding fails.
+    }
+  }
   function download(content,name,type){
     const blob=new Blob([content],{type});
     const url=URL.createObjectURL(blob);
@@ -61,5 +81,5 @@
     document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),1200);
   }
-  window.EmoLexExportEntry={markdown,download};
+  window.EmoLexExportEntry={markdown,offlineMarkdown,download};
 })();

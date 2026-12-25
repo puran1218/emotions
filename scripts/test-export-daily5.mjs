@@ -75,12 +75,33 @@ assert.ok(full.includes(joy.word.feelingEn)&&full.includes(joy.word.feelingZh),'
 assert.ok(full.includes('**Emoji / 情绪符号:**'),'Entry export retains a canonical symbol');
 assert.ok(full.includes(insight.takeaway.en)&&full.includes(insight.takeaway.zh));
 assert.ok(full.includes('## A Little Closer')&&full.includes('## Related feelings'));
-assert.ok(full.includes('images/feeling-placeholder.svg'),'Image link to same-origin current asset');
+assert.ok(full.includes(new URL(joy.illustration.src,doc.baseURI).href),'Image link to same-origin current asset');
 assert.equal(e.libraryJSON,undefined,'Remove unused public bulk JSON export while preserving Markdown');
 e.download(full,'joy-full.md','text/markdown');
 assert.ok(downloads.includes('joy-full.md'));
 const noImage={...joy,illustration:{src:'https://not-trusted.example/image.png'}};
 assert.ok(!e.markdown(noImage,'en',null,entries,doc.baseURI).includes('not-trusted.example'),'Do not export unsafe illustration URLs');
+
+const offlineWindow={};
+const imageBytes=fs.readFileSync(path.join(root,'static/emotions',joy.illustration.src));
+let available=true;
+class MockReader{
+  async readAsDataURL(blob){
+    this.result='data:'+blob.type+';base64,'+Buffer.from(await blob.arrayBuffer()).toString('base64');
+    this.onload();
+  }
+}
+vm.runInNewContext(exportJs,{window:offlineWindow,URL,FileReader:MockReader,
+  fetch:async url=>{
+    assert.equal(url,new URL(joy.illustration.src,doc.baseURI).href);
+    return {ok:available,blob:async()=>new Blob([imageBytes])};
+  }});
+const offline=()=>offlineWindow.EmoLexExportEntry.offlineMarkdown(joy,'zh',insight,entries,doc.baseURI);
+const embedded=await offline();
+assert.ok(embedded.includes('data:image/webp;base64,'+imageBytes.toString('base64')));
+assert.ok(embedded.includes(new URL(joy.illustration.src,doc.baseURI).href));
+available=false;
+assert.equal(await offline(),full,'retain the original link if WebP embedding fails');
 
 const handlers={};
 const rendered={innerHTML:''},status={textContent:''};

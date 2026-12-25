@@ -79,6 +79,13 @@ export function checkArt(){
     const itemSrc=item.illustration.src;
     if(!itemSrc.endsWith('.webp'))continue;
     assert(artifacts.has('static/emotions/'+itemSrc.slice(2)),'Runtime missing WebP '+item.id);
+    if(item.illustration.stage==='preview'){
+      const asset=knownAssets.get(item.id),source=byId.get(item.id);
+      assert(source?.status==='pilot' && source.illustration.stage==='pending' && item.status==='pilot'
+        && asset?.preview===true && asset.stage==='draft' && asset.file==='static/emotions/'+itemSrc.slice(2),
+        'Invalid preview mapping '+item.id);
+      continue;
+    }
     assert(byId.get(item.id)?.illustration.src===itemSrc,'Runtime not projected from canonical art '+item.id);
   }
   console.log('OK: '+imageFiles.length+' published-candidate WebP files, '+total+' bytes; all references and approval boundaries consistent.');
