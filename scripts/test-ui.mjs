@@ -25,8 +25,9 @@ assert.ok(css.includes('--reading-en:')&&css.includes('--reading-zh:')&&css.incl
 assert.ok(css.includes('.image-share-icon{'),'image sharing uses a styled SVG picture icon');
 for(const entry of concepts) for(const lang of ['en','zh']){
   assert.equal(entry.pronunciation[lang].text,entry.word[lang],'speak the title, not feeling form');
-  assert.equal(entry.illustration.src,'./images/feeling-placeholder.svg','pilot artwork should reuse one neutral placeholder across Explore/Detail/share');
-  assert.equal(entry.illustration.stage,'pending');
+  assert.equal(entry.illustration.stage,'preview');
+  assert.ok(entry.illustration.src.startsWith('./images/'+entry.id+'-v'));
+  assert.ok(entry.illustration.src.endsWith('.webp'));
   assert.ok(Array.isArray(entry.say)&&entry.say.length>=3&&entry.say.length<=4,'pilot expressions are 3–4 bilingual examples');
   assert.ok(entry.say.every(x=>x.en&&x.zh),'every expression needs both languages');
 }
@@ -89,8 +90,8 @@ assert.ok(elements.app.innerHTML.includes('class="reading-section meaning-sectio
 assert.ok(elements.app.innerHTML.includes('✎')&&elements.app.innerHTML.includes('❞'),'sketch-style section icons');
 assert.ok(elements.app.innerHTML.includes('class="explore-pane"')&&elements.app.innerHTML.includes('class="detail-pane"'),'both panes share one responsive shell');
 assert.ok(elements.app.innerHTML.includes('class="row-illustration"'),'Explore must show artwork thumbnails');
-assert.ok(elements.app.innerHTML.includes('feeling-placeholder.svg'),'render the shared illustration placeholder');
-assert.ok(elements.app.innerHTML.includes('Illustration coming soon'),'art is visibly labeled pending');
+assert.ok(elements.app.innerHTML.includes(joy.illustration.src),'render the selected illustration');
+assert.ok(elements.app.innerHTML.includes('Illustration preview'),'art is visibly labeled as preview');
 assert.ok(elements.app.innerHTML.includes('data-view="detail"'),'deep link should open detail on phones');
 assert.ok(elements.app.innerHTML.includes('share-image-btn'),'share image control');
 assert.ok(elements.app.innerHTML.includes('class="image-share-icon"'),'share image should show a recognizable picture glyph');
@@ -188,6 +189,7 @@ vm.runInNewContext(shareJs,{
   URL,Image:FakeImage,File:FakeFile,Math,Promise,setTimeout
 });
 const exported=await imageWindow.EmoLexShareImage.prepare(joy,'en');
+assert.ok(imageRequests.includes(new URL(joy.illustration.src,base).href));
 assert.equal(exported.name,'emolex-joy-en.png');
 assert.equal(exported.type,'image/png');
 assert.ok(drawn.some(t=>t.includes(joy.word.en)));

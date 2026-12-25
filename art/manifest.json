@@ -30,7 +30,8 @@
         "thumbnail": "pending",
         "share_png": "pending",
         "microblog": "pending"
-      }
+      },
+      "preview": true
     },
     {
       "concept_id": "frustration",
@@ -60,7 +61,8 @@
         "thumbnail": "pending",
         "share_png": "pending",
         "microblog": "pending"
-      }
+      },
+      "preview": true
     },
     {
       "concept_id": "loneliness",
@@ -90,7 +92,8 @@
         "thumbnail": "pending",
         "share_png": "pending",
         "microblog": "pending"
-      }
+      },
+      "preview": true
     },
     {
       "concept_id": "affection",
@@ -120,7 +123,8 @@
         "thumbnail": "pending",
         "share_png": "pending",
         "microblog": "pending"
-      }
+      },
+      "preview": true
     },
     {
       "concept_id": "relief",
@@ -150,7 +154,8 @@
         "thumbnail": "pending",
         "share_png": "pending",
         "microblog": "pending"
-      }
+      },
+      "preview": true
     },
     {
       "concept_id": "absorbed",
@@ -176,7 +181,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "adventurous",
@@ -202,7 +208,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "alert",
@@ -228,7 +235,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "amazed",
@@ -254,7 +262,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "amused",
@@ -280,7 +289,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "animated",
@@ -306,7 +316,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "appreciative",
@@ -332,7 +343,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "ardent",
@@ -358,7 +370,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "astonished",
@@ -384,7 +397,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "blissful",
@@ -410,7 +424,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "breathless",
@@ -436,7 +451,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "buoyant",
@@ -462,7 +478,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "calm",
@@ -488,7 +505,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "carefree",
@@ -514,7 +532,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "cheerful",
@@ -540,7 +559,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "comfortable",
@@ -566,7 +586,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "complacent",
@@ -592,7 +613,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "composed",
@@ -618,7 +640,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "concerned-met",
@@ -644,7 +667,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "confident",
@@ -670,7 +694,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "contented",
@@ -696,7 +721,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "curious",
@@ -722,7 +748,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "dazzled",
@@ -748,7 +775,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "delighted",
@@ -774,7 +802,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "eager",
@@ -800,7 +829,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "ebullient",
@@ -826,7 +856,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "ecstatic",
@@ -852,7 +883,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "effervescent",
@@ -878,7 +910,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "elated",
@@ -904,7 +937,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "enchanted",
@@ -930,7 +964,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "encouraged",
@@ -956,7 +991,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "energetic",
@@ -982,7 +1018,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "engrossed",
@@ -1008,7 +1045,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "enlivened",
@@ -1034,7 +1072,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "enthusiastic",
@@ -1060,7 +1099,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "excited",
@@ -1086,7 +1126,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "exhilarated",
@@ -1112,7 +1153,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "expansive",
@@ -1138,7 +1180,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "expectant",
@@ -1164,7 +1207,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "exultant",
@@ -1190,7 +1234,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "fascinated",
@@ -1216,7 +1261,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "free",
@@ -1242,7 +1288,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "friendly",
@@ -1268,7 +1315,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "fulfilled",
@@ -1294,7 +1342,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "glad",
@@ -1320,7 +1369,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "gleeful",
@@ -1346,7 +1396,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "glorious",
@@ -1372,7 +1423,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "glowing",
@@ -1398,7 +1450,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "good-humored",
@@ -1424,7 +1477,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "grateful",
@@ -1450,7 +1504,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "gratified",
@@ -1476,7 +1531,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "happy",
@@ -1502,7 +1558,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "helpful",
@@ -1528,7 +1585,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "hopeful",
@@ -1554,7 +1612,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "inquisitive",
@@ -1580,7 +1639,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "inspired",
@@ -1606,7 +1666,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "intense-met",
@@ -1632,7 +1693,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "interested",
@@ -1658,7 +1720,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "intrigued",
@@ -1684,7 +1747,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "invigorated",
@@ -1710,7 +1774,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "involved",
@@ -1736,7 +1801,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "joyous",
@@ -1762,7 +1828,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "jubilant",
@@ -1788,7 +1855,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "keyed-up",
@@ -1814,7 +1882,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "loving",
@@ -1840,7 +1909,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "mellow",
@@ -1866,7 +1936,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "merry",
@@ -1892,7 +1963,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "mirthful",
@@ -1918,7 +1990,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "moved",
@@ -1944,7 +2017,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "optimistic",
@@ -1970,7 +2044,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "overjoyed",
@@ -1996,7 +2071,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "overwhelmed-met",
@@ -2022,7 +2098,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "peaceful",
@@ -2048,7 +2125,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "perky",
@@ -2074,7 +2152,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "pleasant",
@@ -2100,7 +2179,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "pleased",
@@ -2126,7 +2206,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "proud",
@@ -2152,7 +2233,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "quiet",
@@ -2178,7 +2260,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "radiant",
@@ -2204,7 +2287,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "rapturous",
@@ -2230,7 +2314,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "refreshed",
@@ -2256,7 +2341,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "relaxed",
@@ -2282,7 +2368,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "satisfied",
@@ -2308,7 +2395,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "secure",
@@ -2334,7 +2422,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "sensitive-met",
@@ -2360,7 +2449,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "serene",
@@ -2386,7 +2476,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "spellbound",
@@ -2412,7 +2503,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "splendid",
@@ -2438,7 +2530,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "stimulated",
@@ -2464,7 +2557,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "surprised-met",
@@ -2490,7 +2584,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "tender",
@@ -2516,7 +2611,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "thankful",
@@ -2542,7 +2638,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "thrilled",
@@ -2568,7 +2665,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "touched",
@@ -2594,7 +2692,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "tranquil",
@@ -2620,7 +2719,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "trusting",
@@ -2646,7 +2746,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "upbeat",
@@ -2672,7 +2773,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "warm",
@@ -2698,7 +2800,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "wide-awake",
@@ -2724,7 +2827,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "wonderful",
@@ -2750,7 +2854,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "agitated",
@@ -2776,7 +2881,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "alarmed",
@@ -2802,7 +2908,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "aloof",
@@ -2828,7 +2935,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "angry",
@@ -2854,7 +2962,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "zestful",
@@ -2880,7 +2989,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "anxious",
@@ -2906,7 +3016,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "apathetic",
@@ -2932,7 +3043,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "apprehensive",
@@ -2958,7 +3070,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "ashamed",
@@ -2984,7 +3097,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "beat",
@@ -3010,7 +3124,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "bewildered",
@@ -3036,7 +3151,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "bitter",
@@ -3062,7 +3178,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "blue",
@@ -3088,7 +3205,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "bored",
@@ -3114,7 +3232,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "brokenhearted",
@@ -3140,7 +3259,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "chagrined",
@@ -3166,7 +3286,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "cold",
@@ -3192,7 +3313,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "concerned-unmet",
@@ -3218,7 +3340,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "confused",
@@ -3244,7 +3367,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "cross",
@@ -3270,7 +3394,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "dejected",
@@ -3296,7 +3421,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "despairing",
@@ -3322,7 +3448,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "despondent",
@@ -3348,7 +3475,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "detached",
@@ -3374,7 +3502,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disaffected",
@@ -3400,7 +3529,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disappointed",
@@ -3426,7 +3556,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "discouraged",
@@ -3452,7 +3583,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disenchanted",
@@ -3478,7 +3610,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disgruntled",
@@ -3504,7 +3637,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disgusted",
@@ -3530,7 +3664,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disheartened",
@@ -3556,7 +3691,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "dismayed",
@@ -3582,7 +3718,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "displeased",
@@ -3608,7 +3745,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disquieted",
@@ -3634,7 +3772,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "distressed",
@@ -3660,7 +3799,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "disturbed",
@@ -3686,7 +3826,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "downcast",
@@ -3712,7 +3853,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "downhearted",
@@ -3738,7 +3880,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "dull",
@@ -3764,7 +3907,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "edgy",
@@ -3790,7 +3934,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "embarrassed",
@@ -3816,7 +3961,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "embittered",
@@ -3842,7 +3988,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "exasperated",
@@ -3868,7 +4015,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "exhausted",
@@ -3894,7 +4042,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "fatigued",
@@ -3920,7 +4069,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "fearful",
@@ -3946,7 +4096,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "fidgety",
@@ -3972,7 +4123,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "forlorn",
@@ -3998,7 +4150,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "frightened",
@@ -4024,7 +4177,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "furious",
@@ -4050,7 +4204,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "gloomy",
@@ -4076,7 +4231,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "harried",
@@ -4102,7 +4258,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "heavy",
@@ -4128,7 +4285,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "helpless",
@@ -4154,7 +4312,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "hesitant",
@@ -4180,7 +4339,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "horrible",
@@ -4206,7 +4366,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "horrified",
@@ -4232,7 +4393,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "hostile",
@@ -4258,7 +4420,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "humdrum",
@@ -4284,7 +4447,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "hurt",
@@ -4310,7 +4474,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "impatient",
@@ -4336,7 +4501,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "indifferent",
@@ -4362,7 +4528,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "intense-unmet",
@@ -4388,7 +4555,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "irate",
@@ -4414,7 +4582,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "irked",
@@ -4440,7 +4609,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "irritated",
@@ -4466,7 +4636,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "jealous",
@@ -4492,7 +4663,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "jittery",
@@ -4518,7 +4690,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "leery",
@@ -4544,7 +4717,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "lethargic",
@@ -4570,7 +4744,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "listless",
@@ -4596,7 +4771,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "miserable",
@@ -4622,7 +4798,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "mopey",
@@ -4648,7 +4825,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "morose",
@@ -4674,7 +4852,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "mournful",
@@ -4700,7 +4879,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "nervous",
@@ -4726,7 +4906,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "nettled",
@@ -4752,7 +4933,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "overwhelmed-unmet",
@@ -4778,7 +4960,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "panicky",
@@ -4804,7 +4987,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "passive",
@@ -4830,7 +5014,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "perplexed",
@@ -4856,7 +5041,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "pessimistic",
@@ -4882,7 +5068,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "puzzled",
@@ -4908,7 +5095,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "rancorous",
@@ -4934,7 +5122,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "reluctant",
@@ -4960,7 +5149,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "repelled",
@@ -4986,7 +5176,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "resentful",
@@ -5012,7 +5203,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "restless",
@@ -5038,7 +5230,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "sad",
@@ -5064,7 +5257,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "scared",
@@ -5090,7 +5284,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "sensitive-unmet",
@@ -5116,7 +5311,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "shaky",
@@ -5142,7 +5338,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "shocked",
@@ -5168,7 +5365,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "skeptical",
@@ -5194,7 +5392,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "sleepy",
@@ -5220,7 +5419,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "sorrowful",
@@ -5246,7 +5446,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "sorry",
@@ -5272,7 +5473,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "spiritless",
@@ -5298,7 +5500,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "startled",
@@ -5324,7 +5527,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "surprised-unmet",
@@ -5350,7 +5554,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "tepid",
@@ -5376,7 +5581,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "terrified",
@@ -5402,7 +5608,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "tired",
@@ -5428,7 +5635,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "troubled",
@@ -5454,7 +5662,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "uncomfortable",
@@ -5480,7 +5689,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "unconcerned",
@@ -5506,7 +5716,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "uneasy",
@@ -5532,7 +5743,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "unglued",
@@ -5558,7 +5770,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "unhappy",
@@ -5584,7 +5797,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "unnerved",
@@ -5610,7 +5824,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "unsteady",
@@ -5636,7 +5851,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "upset",
@@ -5662,7 +5878,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "uptight",
@@ -5688,7 +5905,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "vexed",
@@ -5714,7 +5932,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "weary",
@@ -5740,7 +5959,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "wistful",
@@ -5766,7 +5986,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "withdrawn",
@@ -5792,7 +6013,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "woeful",
@@ -5818,7 +6040,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "worried",
@@ -5844,7 +6067,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     },
     {
       "concept_id": "wretched",
@@ -5870,7 +6094,8 @@
         "share_png": "pending",
         "microblog": "pending"
       },
-      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication."
+      "note": "Candidate only. Confirm the visible moment matches the canonical bilingual scene before any publication.",
+      "preview": true
     }
   ],
   "placeholder": {

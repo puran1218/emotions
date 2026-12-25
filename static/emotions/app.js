@@ -143,7 +143,7 @@
   function media(e){
     const alt=language==='zh'?e.alt.zh:e.alt.en;
     return '<figure class="artwork-wrap"><img class="artwork" src="'+esc(artworkSrc(e))+'" alt="'+esc(alt)+'" width="960" height="640" decoding="async" loading="eager">'+
-      '<figcaption class="art-caption">'+(e.illustration?.stage==='approved'?'':t('Illustration coming soon','插画即将加入'))+'</figcaption></figure>';
+      '<figcaption class="art-caption">'+(e.illustration?.stage==='approved'?'':e.illustration?.stage==='preview'?t('Illustration preview','插画预览'):t('Illustration coming soon','插画即将加入'))+'</figcaption></figure>';
   }
   function headline(e,context){
     const names=head(e),sp=e.pronunciation?.[language],phrase=sp?.text||names[0];
@@ -319,7 +319,7 @@
     if(action==='share-image'){const e=entries.find(x=>x.id===id);if(e)await shareImage(e);}
     if(action==='export-entry'){
       const e=entries.find(x=>x.id===id),service=window.EmoLexExportEntry;
-      if(e&&service){try{service.download(service.markdown(e,language,closerById.get(id),entries,document.baseURI),'emolex-'+id+'-full.md','text/markdown;charset=utf-8');message(t('Full entry downloaded.','完整词条已下载。'));}catch{message(t('Could not export this entry.','词条导出失败。'));}}
+      if(e&&service){try{service.download(await service.offlineMarkdown(e,language,closerById.get(id),entries,document.baseURI),'emolex-'+id+'-full.md','text/markdown;charset=utf-8');message(t('Full entry downloaded.','完整词条已下载。'));}catch{message(t('Could not export this entry.','词条导出失败。'));}}
     }
     if(action==='clear'){search='';focusSearchAfterRender=true;render();}
     if(action==='filter'){filter=id;render();}
